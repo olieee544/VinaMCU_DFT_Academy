@@ -18,3 +18,12 @@ smoke-sim:
 
 smoke-cocotb:
 	$(MAKE) -C experiments/fundamentals/logic_smoke/cocotb SIM=icarus
+
+# Phase 1C-A target-driven flow
+FLOW_TARGET = $(if $(filter full,$(TARGET)),logic_smoke,$(TARGET))
+FLOW_STAGES = lint sim synth gls cocotb asic postgls lec sta connectivity regression signoff status release
+.PHONY: $(FLOW_STAGES) framework-test
+$(FLOW_STAGES):
+	$(PYTHON) tools/flow/run.py $@ --target $(FLOW_TARGET) $(if $(filter 1,$(FORCE)),--force,)
+framework-test:
+	$(PYTHON) -m unittest discover -s tools/flow/tests -v
