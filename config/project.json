@@ -1,0 +1,1 @@
+{"project":"VinaMCU_DFT_Academy","technology":"sky130","library":"sky130_fd_sc_hd","cpu":"PicoRV32 RV32I","clock_mhz":{"cpu":50,"peri":25,"aon":5,"scan":10,"jtag":5},"curriculum_days":210,"phase":"1A"}

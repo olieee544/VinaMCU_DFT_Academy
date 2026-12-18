@@ -1,0 +1,1 @@
+Use your existing Nix shell first. Do not replace it until the inventory is reviewed. Record the nixpkgs revision, LibreLane version, PDK revision and Python dependencies before creating a reproducible lock.

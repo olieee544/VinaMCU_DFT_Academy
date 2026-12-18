@@ -1,0 +1,40 @@
+/build/
+/.venv/
+__pycache__/
+*.pyc
+
+# Python environment
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated artifacts
+build/
+runs/
+*.log
+*.vcd
+*.fst
+*.vvp
+
+# Nix
+result
+result-*
+
+# Technology files
+pdk/
+.ciel/
+
+# Local configuration and credentials
+.env
+.env.local
+
+# Temporary files
+*.bak
+*.tmp
+*:Zone.Identifier
+
+# IDE
+.vscode/
+.idea/
