@@ -1,0 +1,7 @@
+VCD info: dumpfile build/logic_smoke/logic_smoke.vcd opened for output.
+[PASS] A=0 B=0 outputs=0001
+[PASS] A=0 B=1 outputs=0111
+[PASS] A=1 B=0 outputs=0110
+[PASS] A=1 B=1 outputs=1100
+[PASS] ALL 4 TEST CASES PASSED
+experiments/fundamentals/logic_smoke/tb/tb_logic_smoke.v:75: $finish called at 40000 (1ps)

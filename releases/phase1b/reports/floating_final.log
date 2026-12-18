@@ -1,0 +1,18 @@
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+========== FINAL SIGNAL CONNECTIVITY ==========
+NET net1: drivers=1 loads=4
+NET net2: drivers=1 loads=3
+NET net3: drivers=1 loads=1
+NET net4: drivers=1 loads=1
+NET net5: drivers=1 loads=1
+NET net6: drivers=1 loads=1
+NET A: drivers=1 loads=1
+NET B: drivers=1 loads=1
+NET Y_AND: drivers=1 loads=1
+NET Y_NOT: drivers=1 loads=1
+NET Y_OR: drivers=1 loads=1
+NET Y_XOR: drivers=1 loads=1
+FINAL_NETS_REQUIRING_REVIEW=0

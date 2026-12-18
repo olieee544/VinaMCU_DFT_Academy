@@ -1,0 +1,13 @@
+{
+    "DESIGN_NAME": "logic_smoke",
+    "VERILOG_FILES": [
+        "dir::../rtl/logic_smoke.v"
+    ],
+    "CLOCK_PORT": null,
+    "CLOCK_PERIOD": 20.0,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [0, 0, 100, 100],
+    "RUN_CTS": false,
+    "PNR_SDC_FILE": "dir::logic_smoke.sdc",
+    "SIGNOFF_SDC_FILE": "dir::logic_smoke.sdc"
+}
