@@ -1,0 +1,15 @@
+read_verilog experiments/fundamentals/logic_smoke/rtl/logic_smoke.v
+
+hierarchy -check -top logic_smoke
+
+synth -top logic_smoke -noabc
+
+abc -liberty /home/oliee/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib     -dont_use sky130_fd_sc_hd__lpflow_*     -dont_use sky130_fd_sc_hd__clkinv_*     -dont_use sky130_fd_sc_hd__clkbuf_*
+
+clean
+
+stat -liberty /home/oliee/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+write_verilog -noattr build/logic_smoke/logic_smoke_controlled.v
+
+write_json build/logic_smoke/logic_smoke_controlled.json
