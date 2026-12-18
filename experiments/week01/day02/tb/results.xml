@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1797585442" />
+    <testcase name="capture_hold" classname="test_dff" file="/home/oliee/VinaMCU_DFT_Academy/experiments/week01/day02/tb/test_dff.py" lineno="3" time="0.001878976821899414" sim_time_ns="640.0" ratio_time="340610.90724527347" />
+  </testsuite>
+</testsuites>

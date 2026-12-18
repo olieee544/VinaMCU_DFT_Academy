@@ -1,0 +1,1 @@
+{"DESIGN_NAME":"day02_dff","VERILOG_FILES":["dir::rtl/day02_dff.v"],"CLOCK_PORT":"CK","CLOCK_PERIOD":20,"FP_SIZING":"absolute","DIE_AREA":[0,0,100,100],"CORE_UTILIZATION":5,"RUN_EQY":false}
