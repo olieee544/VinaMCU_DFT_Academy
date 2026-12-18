@@ -1,0 +1,104 @@
+{
+  "target": "full",
+  "tools": {
+    "python3": {
+      "path": "/nix/store/hm3h7sgnzpv3ykw8azgjxkdlvi43jp4j-devshell-dir/bin/python3",
+      "required": true,
+      "status": "PRESENT",
+      "version_output": "Python 3.13.9",
+      "version_exit": 0
+    },
+    "make": {
+      "path": "/nix/store/hm3h7sgnzpv3ykw8azgjxkdlvi43jp4j-devshell-dir/bin/make",
+      "required": true,
+      "status": "PRESENT",
+      "version_output": "GNU Make 4.4.1\nBuilt for x86_64-pc-linux-gnu\nCopyright (C) 1988-2023 Free Software Foundation, Inc.\nLicense GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>\nThis is free software: you are free to change and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law.",
+      "version_exit": 0
+    },
+    "git": {
+      "path": "/nix/store/hm3h7sgnzpv3ykw8azgjxkdlvi43jp4j-devshell-dir/bin/git",
+      "required": true,
+      "status": "PRESENT",
+      "version_output": "git version 2.51.2",
+      "version_exit": 0
+    },
+    "iverilog": {
+      "path": "/nix/store/hm3h7sgnzpv3ykw8azgjxkdlvi43jp4j-devshell-dir/bin/iverilog",
+      "required": true,
+      "status": "PRESENT",
+      "version_output": "Icarus Verilog version 13.0 (devel) ()\n\nCopyright (c) 2000-2024 Stephen Williams (steve@icarus.com)\n\n  This program is free software; you can redistribute it and/or modify\n  it under the terms of the GNU General Public License as published by\n  the Free Software Foundation; either version 2 of the License, or\n  (at your option) any later version.\n\n  This program is distributed in the hope that it will be useful,\n  but WITHOUT ANY WARRANTY; without even the implied warranty of\n  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n  GNU General Public License for more details.\n\n  You should have received a copy of the GNU General Public License along\n  with this program; if not, write to the Free Software Foundation, Inc.,\n  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.\n\nIcarus Verilog Preprocessor version 13.0 (devel) ()\n\nCopyright (c) 1999-2024 Stephen Williams (steve@icarus.com)\n\n  This program is free software; you can redistribute it and/or modify\n  it under the terms of the GNU General Public License as published by\n  the Free Software Foundation; either version 2 of the License, or\n  (at your option) any later version.\n\n  This program is distributed in the hope that it will be useful,\n  but WITHOUT ANY WARRANTY; without even the implied warranty of\n  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n  GNU General Public License for more details.\n\n  You should have received a copy of the GNU General Public License along\n  with this program; if not, write to the Free Software Foundation, Inc.,\n  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.\n\nIcarus Verilog Parser/Elaborator version 13.0 (devel) ()\n\nCopyright (c) 1998-2024 Stephen Williams (steve@icarus.com)\n\n  This program is free software; you can redistribute it and/or modify\n  it under the terms of the GNU General Public License as published by\n  the Free Software Foundation; either version 2 of the License, or\n  (at your option) any later version.\n\n  This program is distributed in the hope that it will be useful,\n  but WITHOUT ANY WARRANTY; without even the implied warranty of\n  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n  GNU General Public License for more details.\n\n  You should have received a copy of the GNU General Public License along\n  with this program; if not, write to the Free Software Foundation, Inc.,\n  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.\n\n FLAGS DLL vvp.tgt\nvvp.tgt: Icarus Verilog VVP Code Generator 13.0 (devel) ()\n\nCopyright (c) 2001-2024 Stephen Williams (steve@icarus.com)\n\n  This program is free software; you can redistribute it and/or modify\n  it under the terms of the GNU General Public License as published by\n  the Free Software Foundation; either version 2 of the License, or\n  (at your option) any later version.\n\n  This program is distributed in the hope that it will be useful,\n  but WITHOUT ANY WARRANTY; without even the implied warranty of\n  MERCHANTABILITY or FITNESS FOR A",
+      "version_exit": 0
+    },
+    "vvp": {
+      "path": "/nix/store/hm3h7sgnzpv3ykw8azgjxkdlvi43jp4j-devshell-dir/bin/vvp",
+      "required": true,
+      "status": "PRESENT",
+      "version_output": "Icarus Verilog runtime version 13.0 (devel) ()\n\nCopyright (c) 2001-2024 Stephen Williams (steve@icarus.com)\n\n  This program is free software; you can redistribute it and/or modify\n  it under the terms of the GNU General Public License as published by\n  the Free Software Foundation; either version 2 of the License, or\n  (at your option) any later version.\n\n  This program is distributed in the hope that it will be useful,\n  but WITHOUT ANY WARRANTY; without even the implied warranty of\n  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n  GNU General Public License for more details.\n\n  You should have received a copy of the GNU General Public License along\n  with this program; if not, write to the Free Software Foundation, Inc.,\n  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.",
+      "version_exit": 0
+    },
+    "verilator": {
+      "path": "/nix/store/hm3h7sgnzpv3ykw8azgjxkdlvi43jp4j-devshell-dir/bin/verilator",
+      "required": true,
+      "status": "PRESENT",
+      "version_output": "Verilator 5.044 2026-01-01 rev v5.040",
+      "version_exit": 0
+    },
+    "yosys": {
+      "path": "/nix/store/hm3h7sgnzpv3ykw8azgjxkdlvi43jp4j-devshell-dir/bin/yosys",
+      "required": true,
+      "status": "PRESENT",
+      "version_output": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+      "version_exit": 0
+    },
+    "librelane": {
+      "path": "/nix/store/hm3h7sgnzpv3ykw8azgjxkdlvi43jp4j-devshell-dir/bin/librelane",
+      "required": true,
+      "status": "PRESENT",
+      "version_output": "LibreLane v3.0.1\n\nCopyright \u00a92025-2026 LibreLane Contributors\n\nAdapted from OpenLane 2.0\nCopyright \u00a92020-2025 Efabless Corporation\n\nAvailable under the Apache License, version 2. Included with the source code,\nbut you can also get a copy at https://www.apache.org/licenses/LICENSE-2.0\n\nIncluded tools and utilities may be distributed under stricter licenses.",
+      "version_exit": 0
+    },
+    "openroad": {
+      "path": "/nix/store/hm3h7sgnzpv3ykw8azgjxkdlvi43jp4j-devshell-dir/bin/openroad",
+      "required": true,
+      "status": "PRESENT",
+      "version_output": "dcf36133a369abc8f3c5e5738cd4d82e4903c0e0",
+      "version_exit": 0
+    },
+    "sta": {
+      "path": "/nix/store/hm3h7sgnzpv3ykw8azgjxkdlvi43jp4j-devshell-dir/bin/sta",
+      "required": false,
+      "status": "PRESENT",
+      "version_output": "2.7.0",
+      "version_exit": 0
+    },
+    "magic": {
+      "path": "/nix/store/hm3h7sgnzpv3ykw8azgjxkdlvi43jp4j-devshell-dir/bin/magic",
+      "required": true,
+      "status": "PRESENT",
+      "version_output": "8.3.623",
+      "version_exit": 0
+    },
+    "klayout": {
+      "path": "/nix/store/hm3h7sgnzpv3ykw8azgjxkdlvi43jp4j-devshell-dir/bin/klayout",
+      "required": true,
+      "status": "PRESENT",
+      "version_output": "KLayout 0.30.7",
+      "version_exit": 0
+    },
+    "netgen": {
+      "path": "/nix/store/hm3h7sgnzpv3ykw8azgjxkdlvi43jp4j-devshell-dir/bin/netgen",
+      "required": true,
+      "status": "PRESENT"
+    }
+  },
+  "cocotb": "2.0.1",
+  "pdk": {
+    "PDK_ROOT": "/home/oliee/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71",
+    "PDK": "sky130A",
+    "STD_CELL_LIBRARY": "sky130_fd_sc_hd",
+    "candidate": "/home/oliee/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A",
+    "candidate_exists": true
+  },
+  "missing": [],
+  "scope": "presence and inventory only; no functional validation"
+}
