@@ -1,0 +1,5 @@
+
+99 assertions PASS
+
+Icarus unavailable: RTL simulation NOT RUN
+Browser and ASIC stages NOT RUN.

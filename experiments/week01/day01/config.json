@@ -1,0 +1,17 @@
+{
+  "DESIGN_NAME": "day01_comb_logic",
+  "VERILOG_FILES": [
+    "dir::rtl/day01_comb_logic.v"
+  ],
+  "CLOCK_PORT": null,
+  "CLOCK_PERIOD": 20,
+  "FP_SIZING": "absolute",
+  "DIE_AREA": [
+    0,
+    0,
+    100,
+    100
+  ],
+  "PNR_SDC_FILE": "dir::constraints/day01.sdc",
+  "SIGNOFF_SDC_FILE": "dir::constraints/day01.sdc"
+}
